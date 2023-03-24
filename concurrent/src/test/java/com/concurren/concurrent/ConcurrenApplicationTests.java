@@ -1,4 +1,4 @@
-package com.concurren.concurren;
+package com.concurren.concurrent;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
