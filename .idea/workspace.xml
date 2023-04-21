@@ -810,6 +810,9 @@
     <history-entry file="SupplyAsyncTest_supplyAsync_7 - 2023.04.21 at 16h 29m 23s.xml">
       <configuration name="SupplyAsyncTest.supplyAsync_7" configurationId="JUnit" />
     </history-entry>
+    <history-entry file="SupplyAsyncTest_supplyAsync_8 - 2023.04.21 at 16h 31m 37s.xml">
+      <configuration name="SupplyAsyncTest.supplyAsync_8" configurationId="JUnit" />
+    </history-entry>
   </component>
   <component name="TimeTrackingManager">
     <option name="totallyTimeSpent" value="12488000" />
