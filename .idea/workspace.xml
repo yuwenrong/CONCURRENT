@@ -14,56 +14,6 @@
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="FUSProjectUsageTrigger">
-    <session id="-8595815">
-      <usages-collector id="statistics.lifecycle.project">
-        <counts>
-          <entry key="project.closed" value="2" />
-          <entry key="project.open.time.1" value="3" />
-          <entry key="project.opened" value="3" />
-        </counts>
-      </usages-collector>
-      <usages-collector id="statistics.file.extensions.open">
-        <counts>
-          <entry key="class" value="1" />
-          <entry key="gitignore" value="3" />
-          <entry key="java" value="16" />
-          <entry key="md" value="5" />
-          <entry key="png" value="1" />
-          <entry key="properties" value="1" />
-          <entry key="xml" value="1" />
-        </counts>
-      </usages-collector>
-      <usages-collector id="statistics.file.types.open">
-        <counts>
-          <entry key="CLASS" value="1" />
-          <entry key="Image" value="1" />
-          <entry key="JAVA" value="16" />
-          <entry key="Markdown" value="5" />
-          <entry key="PLAIN_TEXT" value="3" />
-          <entry key="Properties" value="1" />
-          <entry key="XML" value="1" />
-        </counts>
-      </usages-collector>
-      <usages-collector id="statistics.file.extensions.edit">
-        <counts>
-          <entry key="dummy" value="2" />
-          <entry key="java" value="541" />
-          <entry key="md" value="8" />
-          <entry key="txt" value="23" />
-          <entry key="xml" value="2" />
-        </counts>
-      </usages-collector>
-      <usages-collector id="statistics.file.types.edit">
-        <counts>
-          <entry key="JAVA" value="541" />
-          <entry key="Markdown" value="8" />
-          <entry key="PLAIN_TEXT" value="25" />
-          <entry key="XML" value="2" />
-        </counts>
-      </usages-collector>
-    </session>
-  </component>
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
       <file pinned="false" current-in-tab="false">
@@ -416,12 +366,12 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="Spring Boot.ConcurrenApplication" />
       <item itemvalue="JUnit.SupplyAsyncTest.supplyAsync_5" />
       <item itemvalue="JUnit.RunAsyncTest.testRunasync_2" />
       <item itemvalue="JUnit.SupplyAsyncTest.supplyAsync_6" />
       <item itemvalue="JUnit.SupplyAsyncTest.supplyAsync_7" />
       <item itemvalue="JUnit.SupplyAsyncTest.supplyAsync_8" />
+      <item itemvalue="Spring Boot.ConcurrenApplication" />
     </list>
     <recent_temporary>
       <list>
@@ -603,7 +553,7 @@
         </state>
       </provider>
     </entry>
-    <entry file="jar://D:/FeiLong Soft/org/springframework/boot/spring-boot/2.7.10/spring-boot-2.7.10.jar!/org/springframework/boot/SpringApplication.class">
+    <entry file="jar://$PROJECT_DIR$/../../FeiLong Soft/org/springframework/boot/spring-boot/2.7.10/spring-boot-2.7.10.jar!/org/springframework/boot/SpringApplication.class">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="126">
           <caret line="63" column="13" selection-start-line="63" selection-start-column="13" selection-end-line="63" selection-end-column="13" />
