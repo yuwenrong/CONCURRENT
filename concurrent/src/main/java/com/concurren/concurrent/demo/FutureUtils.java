@@ -10,27 +10,27 @@ import java.util.stream.Collectors;
 
 public class FutureUtils {
 
-    public static <T> CompletableFuture<T> toCompletableFuture(final OctoThriftCallback<?,T> callback , ThriftAsyncCall thriftCall) {
-        CompletableFuture<T> thriftResultFuture = new CompletableFuture<>();
-        callback.addObserver(new OctoObserver<T>() {
-            @Override
-            public void onSuccess(T t) {
-                thriftResultFuture.complete(t);
-            }
-            @Override
-            public void onFailure(Throwable throwable) {
-                thriftResultFuture.completeExceptionally(throwable);
-            }
-        });
-        if (thriftCall != null) {
-            try {
-                thriftCall.invoke();
-            } catch (Exception e) {
-                thriftResultFuture.completeExceptionally(e);
-            }
-        }
-        return thriftResultFuture;
-    }
+//    public static <T> CompletableFuture<T> toCompletableFuture(final OctoThriftCallback<?,T> callback , ThriftAsyncCall thriftCall) {
+//        CompletableFuture<T> thriftResultFuture = new CompletableFuture<>();
+//        callback.addObserver(new OctoObserver<T>() {
+//            @Override
+//            public void onSuccess(T t) {
+//                thriftResultFuture.complete(t);
+//            }
+//            @Override
+//            public void onFailure(Throwable throwable) {
+//                thriftResultFuture.completeExceptionally(throwable);
+//            }
+//        });
+//        if (thriftCall != null) {
+//            try {
+//                thriftCall.invoke();
+//            } catch (Exception e) {
+//                thriftResultFuture.completeExceptionally(e);
+//            }
+//        }
+//        return thriftResultFuture;
+//    }
     /**
      * 设置CF状态为失败
      */
@@ -72,14 +72,14 @@ public class FutureUtils {
      * 将List<CompletableFuture<Map<K, V>>> 转为 CompletableFuture<Map<K, V>>
      * @Param mergeFunction 自定义key冲突时的merge策略
      */
-    public static <K, V> CompletableFuture<Map<K, V>> sequenceMap(
-            Collection<CompletableFuture<Map<K, V>>> completableFutures, BinaryOperator<V> mergeFunction) {
-        return CompletableFuture
-                .allOf(completableFutures.toArray(new CompletableFuture<?>[0]))
-                .thenApply(v -> completableFutures.stream().map(CompletableFuture::join)
-                        .flatMap(map -> map.entrySet().stream())
-                        .collect(Collectors.toMap(Entry::getKey, Entry::getValue, mergeFunction)));
-    }
+//    public static <K, V> CompletableFuture<Map<K, V>> sequenceMap(
+//            Collection<CompletableFuture<Map<K, V>>> completableFutures, BinaryOperator<V> mergeFunction) {
+//        return CompletableFuture
+//                .allOf(completableFutures.toArray(new CompletableFuture<?>[0]))
+//                .thenApply(v -> completableFutures.stream().map(CompletableFuture::join)
+//                        .flatMap(map -> map.entrySet().stream())
+//                        .collect(Collectors.toMap(Entry::getKey, Entry::getValue, mergeFunction)));
+//    }
     /**
      * 将List<CompletableFuture<T>> 转为 CompletableFuture<List<T>>，并过滤调null值
      */
@@ -130,12 +130,12 @@ public class FutureUtils {
     /**
      * 将CompletableFuture<Map<K,V>>的list转为 CompletableFuture<Map<K,V>>。 多个map合并为一个map。 如果key冲突，采用新的value覆盖。
      */
-    public static <K, V> CompletableFuture<Map<K, V>> sequenceMap(
-            Collection<CompletableFuture<Map<K, V>>> completableFutures) {
-        return CompletableFuture
-                .allOf(completableFutures.toArray(new CompletableFuture<?>[0]))
-                .thenApply(v -> completableFutures.stream().map(CompletableFuture::join)
-                        .flatMap(map -> map.entrySet().stream())
-                        .collect(Collectors.toMap(Entry::getKey, Entry::getValue, (a, b) -> b)));
-    }
+//    public static <K, V> CompletableFuture<Map<K, V>> sequenceMap(
+//            Collection<CompletableFuture<Map<K, V>>> completableFutures) {
+//        return CompletableFuture
+//                .allOf(completableFutures.toArray(new CompletableFuture<?>[0]))
+//                .thenApply(v -> completableFutures.stream().map(CompletableFuture::join)
+//                        .flatMap(map -> map.entrySet().stream())
+//                        .collect(Collectors.toMap(Entry::getKey, Entry::getValue, (a, b) -> b)));
+//    }
 }
